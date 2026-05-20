@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Edit page</title>
+    <script src="../../public/js/main.js" defer></script>
+  </head>
+  <body>
+    <%- include("../partials/header") %>
+
+    <h1>Update Blog</h1>
+
+    <form action="/updated/<%= article.slug %>" method="post">
+      <label>Title:</label><br />
+      <input
+        type="text"
+        name="title"
+        size="100"
+        value="<%= article.title %>"
+        required
+      /><br />
+
+      <label>Content:</label><br />
+      <textarea name="content" rows="40" cols="100" required>
+        <%= article.content %></textarea
+      ><br />
+
+      <button type="submit">Update Blog</button>
+    </form>
+    <br />
+
+    <%- include("../partials/footer") %>
+  </body>
+</html>

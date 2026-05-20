@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+  </head>
+  <body>
+    <form action="/submit" method="POST">
+      <h1>How's the sky looking today</h1>
+
+      <input type="text" name="search" placeholder="Search for a place" />
+
+      <button type="submit">Search</button>
+    </form>
+    <div>
+      <% if (time || temperature || wind ) { %>
+      <h3><%= placeName %>, <%= placeCountry %></h3>
+      <p><%= time %></p>
+      <p><%= temperature %></p>
+      <p>Wind <%= wind %></p>
+      <p>Feels like <%= feel %></p>
+      <p>Humidity <%= humid %></p>
+      <% } %>
+    </div>
+    <div>
+      <h3>Hourly</h3>
+      <div
+        style="
+          width: 300px;
+          height: 400px;
+          overflow-y: scroll;
+          padding: 10px;
+          border: 1px solid #ccc;
+        "
+      >
+        <% if (hourly) { %>
+        <p><%= hourly %></p>
+        <p><%= hourlyTemp %></p>
+        <p><%= hourly2 %></p>
+        <p><%= hourlyTemp2 %></p>
+        <p><%= hourly3 %></p>
+        <p><%= hourlyTemp3 %></p>
+        <p><%= hourly4 %></p>
+        <p><%= hourlyTemp4 %></p>
+        <p><%= hourly5 %></p>
+        <p><%= hourlyTemp5 %></p>
+        <p><%= hourly6 %></p>
+        <p><%= hourlyTemp6 %></p>
+        <p><%= hourly7 %></p>
+        <p><%= hourlyTemp7 %></p>
+        <p><%= hourly8 %></p>
+        <p><%= hourlyTemp8 %></p>
+        <p><%= hourly9 %></p>
+        <p><%= hourlyTemp9 %></p>
+        <p><%= hourly10 %></p>
+        <p><%= hourlyTemp10 %></p>
+        <p><%= hourly11 %></p>
+        <p><%= hourlyTemp11 %></p>
+        <p><%= hourly12 %></p>
+        <p><%= hourlyTemp12 %></p>
+        <% } %>
+      </div>
+      <div>
+        <% if (daily) { %>
+        <div>
+          <p><%= daily %></p>
+          <p><%= dailyWind %></p>
+          <p><%= dailyTemp %></p>
+        </div>
+        <div>
+          <p><%= daily2 %></p>
+          <p><%= dailyWind2 %></p>
+          <p><%= dailyTemp2 %></p>
+        </div>
+        <div>
+          <p><%= daily3 %></p>
+          <p><%= dailyWind3 %></p>
+          <p><%= dailyTemp3 %></p>
+        </div>
+        <div>
+          <p><%= daily4 %></p>
+          <p><%= dailyWind4 %></p>
+          <p><%= dailyTemp4 %></p>
+        </div>
+        <div>
+          <p><%= daily5 %></p>
+          <p><%= dailyWind5 %></p>
+          <p><%= dailyTemp5 %></p>
+        </div>
+        <div>
+          <p><%= daily6 %></p>
+          <p><%= dailyWind6 %></p>
+          <p><%= %></p>
+        </div>
+        <div>
+          <p><%= daily7 %></p>
+          <p><%= dailyWind7 %></p>
+          <p><%= dailyTemp7 %></p>
+        </div>
+        <% } %>
+      </div>
+    </div>
+  </body>
+</html>

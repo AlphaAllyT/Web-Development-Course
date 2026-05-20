@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Blog</title>
+  </head>
+  <body>
+    <%- include("partials/header") %>
+
+    <h1>Hi, I am Alliaster</h1>
+    <p>
+      I'm on a journey to become a front-end web developer. I love building
+      little projects, trying out new coding techniques, and sharing what I
+      learn along the way. When I'm not at my desk, you'll find me reading,
+      hiking through the mountains, or challenging myself on rock-climbing
+      walls.
+    </p>
+
+    <p>
+      I started this blog to document my progress, keep myself accountable, and
+      hopefully inspire anyone else who's learning to code. Welcome to my corner
+      of the internet, and thanks for stopping by!
+    </p>
+
+    <img src="../public/images/logo-frontend-mentor.svg" alt="" />
+    <img src="../public/images/logo-github.svg" alt="" />
+    <img src="../public/images/logo-linkedin.svg" alt="" />
+    <img src="../public/images/logo-x.svg" alt="" />
+
+    <h2>Latest Articles</h2>
+
+    <% articles.forEach( article => { %>
+    <li>
+      <h3><a href="/articles/<%= article.slug %>"><%= article.title %></a></h3>
+      <p><%= article.publishedAt %></p>
+      <% const date = new Date(article.publishedAt).toDateString(); %>
+      <small>Published: <%= date %></small>
+    </li>
+
+    <% }) %> <%- include("partials/footer") %>
+  </body>
+</html>

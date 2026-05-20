@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>New Blog Page</title>
+  </head>
+  <body>
+    <%- include("../partials/header") %>
+
+    <h1>Add a new blog post</h1>
+
+    <form action="/newBlogUpdate" method="POST">
+      <label for="title">Title</label><br />
+      <input type="text" name="title" id="title" required /><br />
+
+      <label for="description">Description</label><br />
+      <textarea
+        name="description"
+        cols="80"
+        id="description"
+        required
+      ></textarea
+      ><br />
+
+      <label for="content">Content</label><br />
+      <textarea
+        name="content"
+        rows="20"
+        cols="80"
+        id="content"
+        required
+      ></textarea
+      ><br />
+
+      <button type="submit">Add Post</button>
+    </form>
+
+    <%- include("../partials/footer") %>
+  </body>
+</html>
